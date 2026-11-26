@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💳 SpendTrack
+# 💳 SpendTrack 
 
 ### Full Stack Web Application · Personal Financial Tracking & Budget Management
 **Department of Computer Applications** · Full Stack Development
